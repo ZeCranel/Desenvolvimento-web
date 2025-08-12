@@ -1,0 +1,43 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: black;
+    margin: 2;
+    padding: 5;
+    color: darkred;
+}
+
+header {
+    background-color: rgb(99, 6, 6);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+padding: 20px;
+text-align: center;
+}
+
+button {
+    padding: 20px 50px;
+    background-color: rgb(99, 6, 6);
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+
+button:hover {
+    background-color: rgb(0, 0, 0);
+}
+
+footer {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 0, 0);
+    padding: 20px;
+    text-align: center;
+}
+
+img {
+    max-width: 500px;
+    align-items: center;
+}
